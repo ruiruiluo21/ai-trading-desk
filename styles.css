@@ -104,7 +104,7 @@ a { color: inherit; text-decoration: none; }
 /* ==========================================================================
    Shell
    ========================================================================== */
-.app { display: flex; height: 100vh; overflow: hidden; }
+.app { display: flex; height: 100vh; height: 100dvh; overflow: hidden; }
 
 /* ---- Left navigation ---- */
 .nav {
@@ -167,7 +167,7 @@ a { color: inherit; text-decoration: none; }
 .ai-load-bar i { display: block; height: 100%; width: 90%; background: var(--ai); }
 
 /* ---- Main column ---- */
-.main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.main { flex: 1; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
 
 /* ---- Top market status bar ---- */
 .topbar {
@@ -227,7 +227,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---- Body: workspace + radar ---- */
 .body { flex: 1; display: flex; min-height: 0; }
-.workspace { flex: 1; overflow-y: auto; min-width: 0; padding: 20px 24px 88px; }
+.workspace { flex: 1; overflow-y: auto; min-width: 0; min-height: 0; padding: 20px 24px 88px; -webkit-overflow-scrolling: touch; overscroll-behavior-y: contain; touch-action: pan-y; }
 .ws-inner { max-width: 1020px; margin: 0 auto; }
 
 /* ==========================================================================
