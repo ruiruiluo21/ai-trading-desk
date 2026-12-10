@@ -1,0 +1,29 @@
+# ==========================================================================
+# fly.io 部署配置（推荐：香港 hkg 节点，离大陆最近，腾讯行情最稳）
+# 用法：
+#   1) 安装 flyctl：https://fly.io/docs/getting-started/installing/
+#   2) fly auth login
+#   3) fly deploy        （本目录已含此 fly.toml，会自动读取）
+# 免费额度：3 台 shared-cpu 机器 / 3GB 月流量；min_machines_running=0 闲置自动休眠省资源
+# ==========================================================================
+app = "ai-trading-desk"
+primary_region = "hkg"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[vm]]
+  size = "shared-cpu-1x"
+  cpus = 1
+  memory = "256mb"

@@ -1,0 +1,17 @@
+# ==========================================================================
+# Render 部署配置（免信用卡门槛，新手最省事；默认美西节点，腾讯行情偶有限速）
+# 用法：
+#   1) 把本目录推到 GitHub 仓库
+#   2) render.com → New → Web Service → 关联该仓库
+#   3) Render 会自动识别 render.yaml（Runtime=Docker）；选 Free 计划
+#   4) 部署完成后用分配的 *.onrender.com 域名访问
+# 注意：Render 会自动注入 PORT 环境变量，请勿在此硬编码 PORT。
+# ==========================================================================
+services:
+  - type: web
+    name: ai-trading-desk
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    branch: main
+    healthCheckPath: /api/health

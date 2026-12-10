@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="A股智能交易驾驶舱">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E2A2E"/>
+      <stop offset="0.55" stop-color="#16365C"/>
+      <stop offset="1" stop-color="#1C2E52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.30" r="0.62">
+      <stop offset="0" stop-color="#E1EAF4" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#E1EAF4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+
+  <!-- 网格 -->
+  <g stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2">
+    <line x1="62" y1="205" x2="450" y2="205"/>
+    <line x1="62" y1="297" x2="450" y2="297"/>
+    <line x1="62" y1="389" x2="450" y2="389"/>
+  </g>
+
+  <!-- 蜡烛：红涨 / 绿跌（A股规范） -->
+  <g>
+    <!-- 红涨 -->
+    <line x1="133" y1="317" x2="133" y2="410" stroke="#E5484D" stroke-width="6"/>
+    <rect x="119" y="358" width="28" height="52" rx="4" fill="#E5484D"/>
+    <!-- 绿跌 -->
+    <line x1="205" y1="256" x2="205" y2="338" stroke="#2DBE78" stroke-width="6"/>
+    <rect x="191" y="297" width="28" height="41" rx="4" fill="#2DBE78"/>
+  </g>
+
+  <!-- 暖橙上升趋势线 -->
+  <polyline points="102,348 184,307 266,266 348,205 420,154"
+            fill="none" stroke="#FF8A3D" stroke-opacity="0.20" stroke-width="18"
+            stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="102,348 184,307 266,266 348,205 420,154"
+            fill="none" stroke="#FF8A3D" stroke-width="7"
+            stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 节点 -->
+  <g>
+    <circle cx="102" cy="348" r="11" fill="#E1EAF4"/><circle cx="102" cy="348" r="6" fill="#FF8A3D"/>
+    <circle cx="184" cy="307" r="11" fill="#E1EAF4"/><circle cx="184" cy="307" r="6" fill="#FF8A3D"/>
+    <circle cx="266" cy="266" r="11" fill="#E1EAF4"/><circle cx="266" cy="266" r="6" fill="#FF8A3D"/>
+    <circle cx="348" cy="205" r="11" fill="#E1EAF4"/><circle cx="348" cy="205" r="6" fill="#FF8A3D"/>
+    <circle cx="420" cy="154" r="15" fill="#FF8A3D"/>
+  </g>
+</svg>

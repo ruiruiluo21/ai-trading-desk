@@ -1,0 +1,17 @@
+{
+  "name": "ai-trading-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A股 AI 交易工作台 — 真实行情 + PWA，可部署到云端在手机直接使用",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "icons": "node tools/make-icon.js",
+    "test": "node tools/dom-smoke.js && node tools/server-smoke.js",
+    "test:dom": "node tools/dom-smoke.js",
+    "test:server": "node tools/server-smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

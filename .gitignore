@@ -1,0 +1,7 @@
+node_modules/
+data.live.json
+server/data.live.json
+.env
+server/.llm.json
+*.log
+.DS_Store

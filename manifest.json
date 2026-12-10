@@ -1,0 +1,20 @@
+{
+  "name": "AI Trading Desk · A股智能交易驾驶舱",
+  "short_name": "A股驾驶舱",
+  "description": "面向个人短线交易者的 A股 AI 交易工作台：真实行情、板块主线与轮动、龙头梯队、情绪与资金流向、风控与次日关注点。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0E1620",
+  "theme_color": "#0E2A2E",
+  "categories": ["finance", "productivity", "business"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "apple touch icon" }
+  ]
+}
